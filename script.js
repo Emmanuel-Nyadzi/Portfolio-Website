@@ -9,6 +9,26 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
+
+// ===== STATS SCROLL REVEAL =====
+
+const stats = document.querySelectorAll(".stat");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+}, {
+  threshold: 0.4
+});
+
+stats.forEach(stat => {
+  observer.observe(stat);
+});
+
+
 //const navToggle = document.querySelector(".nav-Toggle")
 //const nav = document.querySelector(".nav-list")
 
