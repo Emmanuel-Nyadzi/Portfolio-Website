@@ -39,6 +39,9 @@ body{
     justify-content: space-between;
 }
 .nav-list{
+    font-family: "Plus Jakarta Sans";
+    font-weight: 500;
+    font-size: 18px;
     height: 0;
     text-align: center;
     list-style: none;
@@ -81,7 +84,7 @@ body{
   z-index: 0;
 }
 
-.nav-list .logo-btn {
+.nav-list .logo-btn{
   position: relative;
   width: 161.39px;
   height: 58px;
@@ -93,6 +96,8 @@ body{
   border: none;
   cursor: pointer;
   z-index: 1;
+  font-family: "Plus Jakarta Sans";
+  font-weight: 500;
 }
 .nav-list .btn-wrapper:hover::before {
   opacity: 1;
@@ -177,6 +182,7 @@ body{
   background: #000;
   border: none;
   color: #fff;
+    font-family: "Plus Jakarta Sans";
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 0.5px;
@@ -352,7 +358,7 @@ body{
 }
 
 
-.stats {
+.stats{
   display: none;
 }
 
@@ -370,7 +376,12 @@ body{
     -webkit-text-fill-color: transparent;
     background-clip: text;
     color: transparent;
+    font-family: "Plus Jakarta Sans";
     font-size: 14px;
+}
+
+.works-msg h4{
+  font-family: "Poppins";
 }
 
 .works-flex {
@@ -407,7 +418,9 @@ body{
   z-index: 2;
 }
 
+
 .ui-text {
+  font-family: "Plus Jakarta";
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 2px;
@@ -422,6 +435,7 @@ body{
 /* MAIN TITLE */
 .overlay-text h3 {
   color: #FFD9D9;
+  font-family: "Poppins";
   font-size: 24px;
   font-weight: 500;
   margin: 0;
@@ -458,6 +472,7 @@ body{
   background: #000;
   border: none;
   color: #fff;
+  font-family: "Urbanist";
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 0.5px;
@@ -473,9 +488,11 @@ body{
         display: none;
     }
 
-    .works-flex .work-item:nth-child(-n+3) {
+.works-flex .work-item:nth-child(-n+3) {
         display: block;
     }
+
+
 
 .blogs{
     display: block;
@@ -491,8 +508,13 @@ body{
     -webkit-text-fill-color: transparent;
     background-clip: text;
     color: transparent;
+    font-family: "Plus Jakarta Sans";
     font-size: 14px;
 }
+.blogs-msg h3{
+  font-family: "Poppins";
+}
+
 .blogs-article-container p{
   color: #666666;
 }
@@ -530,6 +552,7 @@ body{
   background: white;
   border: none;
   color: black;
+  font-family: "Urbanist";
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 0.5px;
@@ -559,10 +582,17 @@ body{
     height: auto;
     display: block;
 }
+.blogs-rect p{
+  font-family: "Plus Jakarta Sans";
+}
+.blogs-rect h4{
+  font-family: "Poppins";
+}
 .blogs-rect h6{
     display: inline-flex;
     align-items: center;
     gap: 6px;
+    font-family: "Plus Jakarta Sans";
 }
 
 /*This makes the articles responsive*/
@@ -573,13 +603,13 @@ body{
 }
 
 /*adjusts inner rectangle*/
-.blogs-rect {
+.blogs-rect{
     background-color: #181818;
     width: 270px;
     height: auto; 
     position: relative; /* keep your design positioning */
     left: 50px;
-    bottom: 30px;
+    bottom: 70px;
     color: white;
     padding: 10px;
 }
@@ -594,8 +624,16 @@ body{
 .testimonials p{
   color: #666666;
 }
+.testimonial-msg p{
+  font-family: "Poppins";
+  font-weight: 400;
+}
 .testimonials .testimony-head{
     text-align: center;
+}
+.testimonial-img h5{
+  font-family: "Poppins";
+  font-weight: 500;
 }
 
 .testimony-head h6 {
@@ -606,15 +644,21 @@ body{
     background-clip: text;
     color: transparent;
     font-size: 14px;
+    font-family: "Plus Jakarta Sans";
+}
+.testimony-head h3{
+  font-family: "Poppins";
 }
 
-.testimonials .testimony-container{
+
+/*.testimonials .testimony-container{
     display: flex;
     flex-direction: column;
     align-items: center;
     row-gap: 30px;
     padding: 10px;
-}
+}*/
+
 .testimonials .testimonial-img{
     display: flex;
     align-items: center;
@@ -630,10 +674,26 @@ body{
     align-items: center;
     column-gap: 15px;
 }
+
+
+
+
+.testimonials .testimony-card {
+    padding: 25px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.testimonials .testimony-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 18px 40px rgba(77, 52, 227, 0.12);
+    }
+
 .testimonials .testimony-card{
     width: 100%;
     height: auto;
-    background-color: #FFFFFF;
+    background-color: #FFFFF
 }
 
 
@@ -672,27 +732,35 @@ body{
 }
 
 
-.faq-left summary {
+.faq-left summary{
+  font-family: "Plus Jakarta Sans";
   color: #fff;
   font-size: 16px;
+  font-weight: 600;
   cursor: pointer;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.faq-left p {
+.faq-left p{
   color: #bdbdbd;
   margin-top: 10px;
+  font-family: "Plus Jakarta Sans";
+  font-weight: 600;
 }
 
 /* RIGHT CONTENT */
 .faq-right {
   margin-top: 30px; /* IMPORTANT for mobile */
+  grid-row: 1;
+}
+.faq-left{
+  grid-row: 2;
 }
 
 .faq-right .tag {
-    display: inline-block; /* 🔑 THIS FIXES IT */
+    display: inline-block;
     background: linear-gradient(135deg, #5635DD, #E63573);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -701,14 +769,21 @@ body{
     font-size: 14px;
     font-weight: 600;
 }
-
+.faq-right span{
+  font-family: "Plus Jakarta Sans";
+  font-weight: 600;
+}
 .faq-right h2 {
   color: #fff;
+  font-family: "Poppins";
+  font-weight: 600;
   font-size: 28px;
 }
 
-.faq-right p {
+.faq-right p{
   color: #bdbdbd;
+  font-family: "Plus Jakarta Sans";
+  font-weight: 500;
 }
 
 
@@ -721,18 +796,21 @@ body{
 }
 
 /* Small heading */
-.cta-small {
+.cta-small{
     display: inline-block; /* 🔑 THIS FIXES IT */
     background: linear-gradient(135deg, #5635DD, #E63573);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     color: transparent;
-    font-size: 14px;
+    font-family: "Plus Jakarta Sans";
+    font-weight: 600;
+    font-size: 16px;
 }
 
 /* Main title */
 .cta-title {
+  font-family: "Poppins";
   font-size: 28px;
   font-weight: 700;
   color: #111;
@@ -755,6 +833,8 @@ body{
 }
 
 .cta-circle span {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 700;
   font-size: 10px;
   letter-spacing: 2px;
   color: #fff;
@@ -765,9 +845,9 @@ body{
   width: 16px;
 }
 
-/* Brand */
-.cta-brand {
-    display: inline-block; /* 🔑 THIS FIXES IT */
+
+/*.cta-brand {
+    display: inline-block;
     background: linear-gradient(135deg, #D63882, #6938D2);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -775,7 +855,7 @@ body{
     color: transparent;
     font-size: 20px;
     margin-bottom: 50px;
-}
+}*/
 
 /* Socials */
 .cta-socials {
@@ -797,7 +877,9 @@ body{
   display: flex;
   flex-direction: column;
   gap: 10px;
-  font-size: 11px;
+  font-family: "Poppins";
+  font-weight: ;
+  font-size: 16px;
   color: #999;
 }
 
@@ -1003,7 +1085,7 @@ body{
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(2, auto);
     gap: 50px;
-    text-align: center;
+    text-align: start;
     padding-right: 50px;
 }
 .services-designs #adjust{
@@ -1069,7 +1151,8 @@ body{
 
   .stats-container {
     display: flex;
-    justify-content: space-between; /* spread evenly */
+    justify-content: center;
+    column-gap: 160px;
     align-items: center;
   }
 
@@ -1097,20 +1180,20 @@ body{
 
 .works{
     padding-left: 100px;
+    margin-top: 50px;
 }
 .works .works-info{
     display: flex;
     align-items: center;
     column-gap: 775px;
-    margin-bottom: px;
+    padding-left: 0px;
 }
+
 .works-info button{
     width: 150px;
     height: 50px;
     border: none;
     background-color: black;
-    position: relative;
-    left: -px;
 }
 
 .works-flex {
@@ -1131,9 +1214,7 @@ body{
     max-width: 100%;
 }
 
-/*.work-item:nth-child(n+4) {
-    display: block;
-}*/
+
 .works-flex .work-item {
         display: block !important; /* force all items to show */
     }
@@ -1188,13 +1269,51 @@ body{
 .testimonials .testimony-head{
     text-align: center;
 }
-.testimonials .testimony-container{
+/*.testimonials .testimony-container{
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
     column-gap: 30px;
-}
+}*/
+
+.testimonials .testimony-container {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 40px;
+        padding: 20px 40px;
+        scroll-behavior: smooth;
+    }
+
+    /* Hide ugly scrollbar (clean look) */
+    .testimonials .testimony-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .testimonials .testimony-container {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .testimonials .testimony-card {
+        flex: 0 0 420px;
+        scroll-snap-align: center;
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+        transition: transform 0.4s ease;
+    }
+
+    /* Subtle scaling on hover (desktop only) */
+    .testimonials .testimony-card:hover {
+        transform: scale(1.05);
+    }
+
+
+
+
+
 .testimonials .testimonial-img{
     display: flex;
     align-items: center;
@@ -1217,6 +1336,8 @@ body{
 }
 
 
+
+
 .faq-container {
     grid-template-columns: 1fr 1fr;
     gap: 50px;
@@ -1226,6 +1347,11 @@ body{
   .faq-right {
     margin-top: 0;
   }
+
+  .faq-right,
+.faq-left {
+  grid-row: auto;
+}
 
   .faq-right h2 {
     font-size: 36px;
